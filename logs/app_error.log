@@ -1,0 +1,287 @@
+2026-11-28 20:06:06,912 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-28 20:06:06,914 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-28 20:06:06,923 [INFO] werkzeug:  * Restarting with stat
+2026-11-28 20:06:08,496 [WARNING] werkzeug:  * Debugger is active!
+2026-11-28 20:06:08,504 [INFO] werkzeug:  * Debugger PIN: 132-959-970
+2026-11-28 20:10:59,160 [INFO] werkzeug: 127.0.0.1 - - [28/Nov/2026 20:10:59] "GET /api/v1/advanced/products?page=1&per_page=5&search= HTTP/1.1" 200 -
+2026-11-28 20:11:38,620 [INFO] werkzeug: 127.0.0.1 - - [28/Nov/2026 20:11:38] "GET /api/v1/advanced/products?page=1&per_page=5&search=/api/v1/auth-val/trigger-500-demo HTTP/1.1" 200 -
+2026-11-28 20:11:49,121 [INFO] werkzeug: 127.0.0.1 - - [28/Nov/2026 20:11:49] "GET /api/v1/advanced/products?page=1&per_page=5&search= HTTP/1.1" 200 -
+2026-11-28 20:12:07,002 [INFO] werkzeug: 127.0.0.1 - - [28/Nov/2026 20:12:07] "GET /api/v1/advanced/products?page=1&per_page=5&search= HTTP/1.1" 200 -
+2026-11-28 21:42:51,003 [INFO] werkzeug:  * Detected change in 'c:\\Users\\ASUS\\OneDrive\\Dokumen\\UTS BE smt 3\\umkm_per\\app\\routes\\advanced_routes.py', reloading
+2026-11-28 21:42:51,837 [INFO] werkzeug:  * Restarting with stat
+2026-11-28 21:43:02,153 [WARNING] werkzeug:  * Debugger is active!
+2026-11-28 21:43:02,196 [INFO] werkzeug:  * Debugger PIN: 132-959-970
+2026-11-28 21:44:44,996 [INFO] werkzeug: 127.0.0.1 - - [28/Nov/2026 21:44:44] "GET /api/v1/advanced/products?page=1&per_page=5&search= HTTP/1.1" 200 -
+2026-11-30 09:08:31,574 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-11-30 09:08:31,582 [INFO] werkzeug: Press CTRL+C to quit
+2026-11-30 09:08:31,598 [INFO] werkzeug:  * Restarting with stat
+2026-11-30 09:08:34,768 [WARNING] werkzeug:  * Debugger is active!
+2026-11-30 09:08:34,787 [INFO] werkzeug:  * Debugger PIN: 132-959-970
+2026-12-01 10:16:11,923 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-12-01 10:16:11,924 [INFO] werkzeug: Press CTRL+C to quit
+2026-12-01 10:16:11,929 [INFO] werkzeug:  * Restarting with stat
+2026-12-01 10:16:13,069 [WARNING] werkzeug:  * Debugger is active!
+2026-12-01 10:16:13,078 [INFO] werkzeug:  * Debugger PIN: 132-959-970
+2026-12-01 10:27:29,040 [ERROR] werkzeug: 127.0.0.1 - - [01/Dec/2026 10:27:29] code 400, message Bad request syntax ('\x16\x03\x01\x00á\x01\x00\x00Ý\x03\x03ÚJ)\x99\x1ahxqîcò\x9bà\x8dÇc\x9fg\x91r\x14\x04\x18\x17ì%gýö')
+2026-12-01 10:27:29,041 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 10:27:29] "\x16\x03\x01\x00á\x01\x00\x00Ý\x03\x03ÚJ)\x99\x1ahxqîcò\x9bà\x8dÇc\x9fg\x91r\x14\x04\x18\x17ì%gýö" 400 -
+2026-12-01 10:31:04,806 [INFO] werkzeug:  * Detected change in 'c:\\Users\\ASUS\\OneDrive\\Dokumen\\UTS BE smt 3\\umkm_per\\run.py', reloading
+2026-12-01 10:31:05,659 [INFO] werkzeug:  * Restarting with stat
+2026-12-01 10:31:08,372 [WARNING] werkzeug:  * Debugger is active!
+2026-12-01 10:31:08,384 [INFO] werkzeug:  * Debugger PIN: 132-959-970
+2026-12-01 10:31:15,372 [INFO] werkzeug:  * Detected change in 'c:\\Users\\ASUS\\OneDrive\\Dokumen\\UTS BE smt 3\\umkm_per\\run.py', reloading
+2026-12-01 10:31:16,046 [INFO] werkzeug:  * Restarting with stat
+2026-12-01 10:31:23,056 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-12-01 10:31:23,057 [INFO] werkzeug: Press CTRL+C to quit
+2026-12-01 10:31:23,061 [INFO] werkzeug:  * Restarting with stat
+2026-12-01 10:31:24,197 [WARNING] werkzeug:  * Debugger is active!
+2026-12-01 10:31:24,202 [INFO] werkzeug:  * Debugger PIN: 132-959-970
+2026-12-01 10:32:01,706 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 10:32:01] "GET /api/kategori HTTP/1.1" 200 -
+2026-12-01 10:32:49,487 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 10:32:49] "GET /api/v1/logs/<string:log_id> HTTP/1.1" 400 -
+2026-12-01 10:54:29,623 [ERROR] global_error_handler: [500 InternalServerError] GET /api/kategori: (pymysql.err.OperationalError) (2006, "MySQL server has gone away (ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))")
+[SQL: SELECT kategoris.id AS kategoris_id, kategoris.nama_kategori AS kategoris_nama_kategori, kategoris.deskripsi AS kategoris_deskripsi 
+FROM kategoris]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 844, in _write_bytes
+    self._sock.sendall(data)
+    ~~~~~~~~~~~~~~~~~~^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\engine\base.py", line 1958, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\engine\default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\cursors.py", line 170, in execute
+    result = self._query(query)
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\cursors.py", line 335, in _query
+    conn.query(q)
+    ~~~~~~~~~~^^^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 580, in query
+    self._execute_command(COMMAND.COM_QUERY, sql)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 896, in _execute_command
+    self._write_bytes(packet)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 847, in _write_bytes
+    raise err.OperationalError(
+        CR.CR_SERVER_GONE_ERROR, f"MySQL server has gone away ({e!r})"
+    )
+pymysql.err.OperationalError: (2006, "MySQL server has gone away (ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Dokumen\UTS BE smt 3\umkm_per\app\controllers\kategori_controller.py", line 11, in get_all_kategori
+    kategoris = KategoriRepository.get_all()
+  File "c:\Users\ASUS\OneDrive\Dokumen\UTS BE smt 3\umkm_per\app\repositories\kategori_repo.py", line 8, in get_all
+    return Kategori.query.all()
+           ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\orm\query.py", line 2768, in all
+    return self._iter().all()  # type: ignore[return-value]
+           ~~~~~~~~~~^^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\orm\query.py", line 2921, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+        params,
+        ^^^^^^^
+        execution_options={"_sa_orm_load_options": self.load_options},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\orm\session.py", line 2473, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\orm\session.py", line 2363, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<4 lines>...
+        conn,
+        ^^^^^
+    )
+    ^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\orm\context.py", line 320, in orm_execute_statement
+    result = conn.execute(
+        statement, params or {}, execution_options=execution_options
+    )
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\engine\base.py", line 1463, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\sql\elements.py", line 533, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\engine\base.py", line 1683, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<9 lines>...
+        param_dict=param_dict,
+    )
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\engine\base.py", line 1837, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\engine\base.py", line 1977, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\engine\base.py", line 2347, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\engine\base.py", line 1958, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sqlalchemy\engine\default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\cursors.py", line 170, in execute
+    result = self._query(query)
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\cursors.py", line 335, in _query
+    conn.query(q)
+    ~~~~~~~~~~^^^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 580, in query
+    self._execute_command(COMMAND.COM_QUERY, sql)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 896, in _execute_command
+    self._write_bytes(packet)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\ASUS\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pymysql\connections.py", line 847, in _write_bytes
+    raise err.OperationalError(
+        CR.CR_SERVER_GONE_ERROR, f"MySQL server has gone away ({e!r})"
+    )
+sqlalchemy.exc.OperationalError: (pymysql.err.OperationalError) (2006, "MySQL server has gone away (ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))")
+[SQL: SELECT kategoris.id AS kategoris_id, kategoris.nama_kategori AS kategoris_nama_kategori, kategoris.deskripsi AS kategoris_deskripsi 
+FROM kategoris]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+
+2026-12-01 10:54:29,738 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 10:54:29] "GET /api/kategori HTTP/1.1" 500 -
+2026-12-01 11:11:43,922 [ERROR] app.routes.advanced_routes: Rollback Transaksi MySQL: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on 'localhost' ([WinError 10061] No connection could be made because the target machine actively refused it)")
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+2026-12-01 11:11:43,925 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 11:11:43] "POST /api/v1/advanced/products/transaction-demo HTTP/1.1" 500 -
+2026-12-01 11:16:07,614 [INFO] werkzeug:  * Detected change in 'c:\\Users\\ASUS\\OneDrive\\Dokumen\\UTS BE smt 3\\umkm_per\\app\\schemas\\user_schema.py', reloading
+2026-12-01 11:16:08,495 [INFO] werkzeug:  * Restarting with stat
+2026-12-01 11:26:12,037 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-12-01 11:26:12,039 [INFO] werkzeug: Press CTRL+C to quit
+2026-12-01 11:26:12,042 [INFO] werkzeug:  * Restarting with stat
+2026-12-01 11:26:13,635 [WARNING] werkzeug:  * Debugger is active!
+2026-12-01 11:26:13,643 [INFO] werkzeug:  * Debugger PIN: 132-959-970
+2026-12-01 11:32:03,218 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 11:32:03] "POST /api/v1/advanced/products/transaction-demo HTTP/1.1" 201 -
+2026-12-01 11:36:24,914 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 11:36:24] "POST /api/v1/auth-val/register HTTP/1.1" 201 -
+2026-12-01 11:39:33,836 [WARNING] app.routes.mongo_log_routes: Validasi POST MongoDB Gagal: {'_schema': ['Invalid input type.']}
+2026-12-01 11:39:33,839 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 11:39:33] "POST /api/v1/logs HTTP/1.1" 400 -
+2026-12-01 11:40:00,575 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 11:40:00] "GET /api/v1/logs HTTP/1.1" 200 -
+2026-12-01 11:43:43,621 [INFO] global_error_handler: [404 NotFound] GET /api/kategori
+2026-12-01 11:43:43,630 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 11:43:43] "GET /api/kategori HTTP/1.1" 404 -
+2026-12-01 11:43:51,197 [INFO] global_error_handler: [404 NotFound] GET /api/kategori
+2026-12-01 11:43:51,199 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 11:43:51] "GET /api/kategori HTTP/1.1" 404 -
+2026-12-01 11:44:15,615 [INFO] global_error_handler: [404 NotFound] GET /api/kategori
+2026-12-01 11:44:15,623 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 11:44:15] "GET /api/kategori HTTP/1.1" 404 -
+2026-12-01 11:45:08,307 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-12-01 11:45:08,308 [INFO] werkzeug: Press CTRL+C to quit
+2026-12-01 11:45:08,312 [INFO] werkzeug:  * Restarting with stat
+2026-12-01 11:45:10,133 [WARNING] werkzeug:  * Debugger is active!
+2026-12-01 11:45:10,142 [INFO] werkzeug:  * Debugger PIN: 132-959-970
+2026-12-01 11:46:09,685 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-12-01 11:46:09,686 [INFO] werkzeug: Press CTRL+C to quit
+2026-12-01 11:46:09,691 [INFO] werkzeug:  * Restarting with stat
+2026-12-01 11:46:11,631 [WARNING] werkzeug:  * Debugger is active!
+2026-12-01 11:46:11,642 [INFO] werkzeug:  * Debugger PIN: 132-959-970
+2026-12-01 11:46:32,986 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-12-01 11:46:32,989 [INFO] werkzeug: Press CTRL+C to quit
+2026-12-01 11:46:32,992 [INFO] werkzeug:  * Restarting with stat
+2026-12-01 11:46:34,878 [WARNING] werkzeug:  * Debugger is active!
+2026-12-01 11:46:34,890 [INFO] werkzeug:  * Debugger PIN: 132-959-970
+2026-12-01 11:48:22,271 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 11:48:22] "PUT /api/v1/logs/<5> HTTP/1.1" 400 -
+2026-12-01 11:48:32,298 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 11:48:32] "PUT /api/v1/logs/<1> HTTP/1.1" 400 -
+2026-12-01 11:48:50,705 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 11:48:50] "GET /api/v1/logs/<1> HTTP/1.1" 400 -
+2026-12-01 11:48:58,737 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 11:48:58] "GET /api/v1/logs/<2> HTTP/1.1" 400 -
+2026-12-01 11:50:39,196 [WARNING] app.routes.advanced_routes: Validasi Transaksi MySQL Gagal: {'nama_kategori': ['Nama kategori harus 3–50 karakter.'], 'nama_produk': ["Field 'nama_produk' wajib diisi."], 'harga': ["Field 'harga' harus berupa angka valid."], 'stok': ['Stok tidak boleh bernilai negatif.']}
+2026-12-01 11:50:39,199 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 11:50:39] "POST /api/v1/advanced/products/transaction-demo HTTP/1.1" 400 -
+2026-12-01 14:18:05,353 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-12-01 14:18:05,357 [INFO] werkzeug: Press CTRL+C to quit
+2026-12-01 14:18:05,361 [INFO] werkzeug:  * Restarting with stat
+2026-12-01 14:18:06,426 [WARNING] werkzeug:  * Debugger is active!
+2026-12-01 14:18:06,434 [INFO] werkzeug:  * Debugger PIN: 132-959-970
+2026-12-01 14:18:50,092 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 14:18:50] "GET /api/v1/advanced/products HTTP/1.1" 200 -
+2026-12-01 14:25:32,762 [INFO] werkzeug:  * Detected change in 'c:\\Users\\ASUS\\OneDrive\\Dokumen\\UTS BE smt 3\\umkm_per\\app\\config.py', reloading
+2026-12-01 14:25:33,218 [INFO] werkzeug:  * Restarting with stat
+2026-12-01 14:25:34,868 [WARNING] werkzeug:  * Debugger is active!
+2026-12-01 14:25:34,877 [INFO] werkzeug:  * Debugger PIN: 132-959-970
+2026-12-01 14:25:52,537 [INFO] werkzeug:  * Detected change in 'c:\\Users\\ASUS\\OneDrive\\Dokumen\\UTS BE smt 3\\umkm_per\\app\\config.py', reloading
+2026-12-01 14:25:53,186 [INFO] werkzeug:  * Restarting with stat
+2026-12-01 23:28:58,220 [INFO] werkzeug: WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+2026-12-01 23:28:58,222 [INFO] werkzeug: Press CTRL+C to quit
+2026-12-01 23:28:58,225 [INFO] werkzeug:  * Restarting with stat
+2026-12-01 23:29:00,198 [WARNING] werkzeug:  * Debugger is active!
+2026-12-01 23:29:00,210 [INFO] werkzeug:  * Debugger PIN: 132-959-970
+2026-12-01 23:41:37,609 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 23:41:37] "OPTIONS /api/v1/auth/register HTTP/1.1" 200 -
+2026-12-01 23:41:37,934 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 23:41:37] "POST /api/v1/auth/register HTTP/1.1" 201 -
+2026-12-01 23:41:42,207 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 23:41:42] "OPTIONS /api/v1/auth/login HTTP/1.1" 200 -
+2026-12-01 23:41:42,422 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 23:41:42] "POST /api/v1/auth/login HTTP/1.1" 200 -
+2026-12-01 23:41:42,550 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 23:41:42] "OPTIONS /api/v1/advanced/products?page=1&per_page=5&search= HTTP/1.1" 200 -
+2026-12-01 23:41:42,696 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 23:41:42] "GET /api/v1/advanced/products?page=1&per_page=5&search= HTTP/1.1" 200 -
+2026-12-01 23:42:43,221 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 23:42:43] "OPTIONS /api/v1/advanced/products/transaction-demo HTTP/1.1" 200 -
+2026-12-01 23:42:43,527 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 23:42:43] "POST /api/v1/advanced/products/transaction-demo HTTP/1.1" 201 -
+2026-12-01 23:42:43,654 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 23:42:43] "OPTIONS /api/v1/advanced/products?page=1&per_page=5&search= HTTP/1.1" 200 -
+2026-12-01 23:42:44,054 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 23:42:44] "GET /api/v1/advanced/products?page=1&per_page=5&search= HTTP/1.1" 200 -
+2026-12-01 23:42:53,436 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 23:42:53] "OPTIONS /api/v1/advanced/products?page=2&per_page=5&search= HTTP/1.1" 200 -
+2026-12-01 23:42:53,461 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 23:42:53] "GET /api/v1/advanced/products?page=2&per_page=5&search= HTTP/1.1" 200 -
+2026-12-01 23:42:56,475 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 23:42:56] "OPTIONS /api/v1/advanced/products?page=1&per_page=5&search= HTTP/1.1" 200 -
+2026-12-01 23:42:56,664 [INFO] werkzeug: 127.0.0.1 - - [01/Dec/2026 23:42:56] "GET /api/v1/advanced/products?page=1&per_page=5&search= HTTP/1.1" 200 -
+2026-12-02 00:52:36,823 [INFO] werkzeug: 127.0.0.1 - - [02/Dec/2026 00:52:36] "OPTIONS /api/v1/auth/login HTTP/1.1" 200 -
+2026-12-02 00:52:37,104 [INFO] werkzeug: 127.0.0.1 - - [02/Dec/2026 00:52:37] "POST /api/v1/auth/login HTTP/1.1" 200 -
+2026-12-02 00:52:37,218 [INFO] werkzeug: 127.0.0.1 - - [02/Dec/2026 00:52:37] "OPTIONS /api/v1/advanced/products?page=1&per_page=5&search= HTTP/1.1" 200 -
+2026-12-02 00:52:37,274 [INFO] werkzeug: 127.0.0.1 - - [02/Dec/2026 00:52:37] "GET /api/v1/advanced/products?page=1&per_page=5&search= HTTP/1.1" 200 -
+2026-12-02 01:01:32,429 [INFO] werkzeug: 127.0.0.1 - - [02/Dec/2026 01:01:32] "OPTIONS /api/v1/advanced/products?page=1&per_page=6&search= HTTP/1.1" 200 -
+2026-12-02 01:01:32,487 [INFO] werkzeug: 127.0.0.1 - - [02/Dec/2026 01:01:32] "GET /api/v1/advanced/products?page=1&per_page=6&search= HTTP/1.1" 200 -
+2026-12-02 01:08:12,336 [INFO] werkzeug: 127.0.0.1 - - [02/Dec/2026 01:08:12] "OPTIONS /api/v1/advanced/products?page=1&per_page=6&search= HTTP/1.1" 200 -
+2026-12-02 01:08:12,351 [INFO] werkzeug: 127.0.0.1 - - [02/Dec/2026 01:08:12] "GET /api/v1/advanced/products?page=1&per_page=6&search= HTTP/1.1" 401 -
